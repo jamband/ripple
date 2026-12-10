@@ -1,5 +1,9 @@
 # Ripple Change Log
 
+## v0.19.1 - 2026.12.10
+
+- Add: support for php 8.6 [903e5fc](https://github.com/jamband/ripple/commit/903e5fce5ae1aa28f03dfae3b52e808b10e1a088)
+
 ## v0.19.0 - 2026.12.10
 
 - Change: drop support for php 8.2 [80cf131](https://github.com/jamband/ripple/commit/80cf1314cec49aaec22938885f16da03242c7049)
