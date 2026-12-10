@@ -21,9 +21,9 @@ use ReflectionClass;
 
 class BandcampTest extends TestCase
 {
-    private const URL_TRACK = 'https://foo.bandcamp.com/track/title';
-    private const URL_ALBUM = 'https://foo.bandcamp.com/album/title';
-    private const URL_RELEASES = 'https://foo.bandcamp.com/releases';
+    private const string URL_TRACK = 'https://foo.bandcamp.com/track/title';
+    private const string URL_ALBUM = 'https://foo.bandcamp.com/album/title';
+    private const string URL_RELEASES = 'https://foo.bandcamp.com/releases';
 
     public function testIsFinal(): void
     {

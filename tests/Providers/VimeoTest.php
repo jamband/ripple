@@ -21,7 +21,7 @@ use ReflectionClass;
 
 class VimeoTest extends TestCase
 {
-    private const URL_TRACK = 'https://vimeo.com/123';
+    private const string URL_TRACK = 'https://vimeo.com/123';
 
     public function testIsFinal(): void
     {

@@ -23,7 +23,7 @@ use Jamband\Ripple\Providers\ProviderInterface;
  */
 class Ripple
 {
-    protected const BANDCAMP_HOSTS =
+    protected const string BANDCAMP_HOSTS =
         'bandcamp\.com|'.
         'fikarecordings\.com|'.
         'mamabirdrecordingco\.com|'.
@@ -32,7 +32,7 @@ class Ripple
         'wrwtfww\.com';
 
     /** @var array<string, string> */
-    protected const PATTERNS = [
+    protected const array PATTERNS = [
         Providers\Bandcamp::class => 'https?://([a-z0-9-]+\.)?('.self::BANDCAMP_HOSTS.')/((track|album)/[\w-]+|releases)',
         Providers\SoundCloud::class => 'https://soundcloud\.com/[\w-]+/(sets/)?[\w-]+',
         Providers\Vimeo::class => 'https://vimeo\.com/[0-9]+',

@@ -21,8 +21,8 @@ use ReflectionClass;
 
 class SoundCloudTest extends TestCase
 {
-    private const URL_TRACK = 'https://soundcloud.com/foo/title';
-    private const URL_PLAYLIST = 'https://soundcloud.com/foo/sets/title';
+    private const string URL_TRACK = 'https://soundcloud.com/foo/title';
+    private const string URL_PLAYLIST = 'https://soundcloud.com/foo/sets/title';
 
     public function testIsFinal(): void
     {

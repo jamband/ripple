@@ -22,7 +22,7 @@ use stdClass;
  */
 final class YouTube extends Provider implements ProviderInterface
 {
-    private const ENDPOINT = 'https://www.youtube.com/oembed?url=';
+    private const string ENDPOINT = 'https://www.youtube.com/oembed?url=';
 
     public function url(): string
     {

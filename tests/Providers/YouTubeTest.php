@@ -21,9 +21,9 @@ use ReflectionClass;
 
 class YouTubeTest extends TestCase
 {
-    private const URL_TRACK_1 = 'https://www.youtube.com/watch?v=foo123';
-    private const URL_TRACK_2 = 'https://youtu.be/foo123';
-    private const URL_PLAYLIST = 'https://www.youtube.com/playlist?list=bar456';
+    private const string URL_TRACK_1 = 'https://www.youtube.com/watch?v=foo123';
+    private const string URL_TRACK_2 = 'https://youtu.be/foo123';
+    private const string URL_PLAYLIST = 'https://www.youtube.com/playlist?list=bar456';
 
     public function testIsFinal(): void
     {
