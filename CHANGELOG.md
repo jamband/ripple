@@ -1,5 +1,13 @@
 # Ripple Change Log
 
+## v0.20.0 - 2026.12.10
+
+- Chore: use new dom api [6451f3f](https://github.com/jamband/ripple/commit/6451f3fbbbe6e2f0bb1125e1523e9102cf5a7cdf)
+- Chore: omit parentheses around the new call [17a5333](https://github.com/jamband/ripple/commit/17a5333386458f80e09d3035ab28b9f0ec185b3c)
+- Chore: add some class constant types [7ad6df1](https://github.com/jamband/ripple/commit/7ad6df103a543342770189235b7049ebb9e08b2b)
+- Chore: update phpunit version to 13.x [0007b1f](https://github.com/jamband/ripple/commit/0007b1fa98b0788348a3a615e760f78c773e2bb9)
+- Change: drop support for php 8.3 [5c2fe8a](https://github.com/jamband/ripple/commit/5c2fe8a64723ea86a3b619386f9668d4015f8489)
+
 ## v0.19.1 - 2026.12.10
 
 - Add: support for php 8.6 [903e5fc](https://github.com/jamband/ripple/commit/903e5fce5ae1aa28f03dfae3b52e808b10e1a088)
