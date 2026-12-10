@@ -27,7 +27,9 @@ final class SoundCloud extends Provider implements ProviderInterface
     public function id(): string|null
     {
         $this->request($this->url);
-        $content = $this->query('//meta[@property="twitter:player"]/@content');
+
+        $content = $this->query('meta[property="twitter:player"]')
+            ?->getAttribute('content') ?: null;
 
         if (null !== $content) {
             // SoundCloud widget URLs may be double-encoded (e.g. %3A -> %253A),
@@ -46,14 +48,16 @@ final class SoundCloud extends Provider implements ProviderInterface
     {
         $this->request($this->url);
 
-        return $this->query('//meta[@property="og:title"]/@content');
+        return $this->query('meta[property="og:title"]')
+            ?->getAttribute('content') ?: null;
     }
 
     public function image(): string|null
     {
         $this->request($this->url);
 
-        return $this->query('//meta[@property="og:image"]/@content');
+        return $this->query('meta[property="og:image"]')
+            ?->getAttribute('content') ?: null;
     }
 
     public function embed(string|null $url = null, string|null $id = null): string

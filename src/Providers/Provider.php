@@ -13,8 +13,8 @@ declare(strict_types=1);
 
 namespace Jamband\Ripple\Providers;
 
-use DOMDocument;
-use DOMXPath;
+use Dom\Element;
+use Dom\HTMLDocument;
 
 class Provider
 {
@@ -60,32 +60,13 @@ class Provider
         }
     }
 
-    protected function query(string $expression): string|null
+    protected function query(string $selector): Element|null
     {
-        libxml_use_internal_errors(true);
-
-        $dom = new DOMDocument();
-        $dom->preserveWhiteSpace = false;
-
-        if (null !== $this->response && '' !== $this->response) {
-            $dom->loadHTML(
-                mb_encode_numericentity(
-                    $this->response,
-                    [0x80, 0x10FFFF, 0, 0x1FFFFF],
-                    'UTF-8'
-                )
-            );
+        if (null === $this->response || '' === $this->response) {
+            return null;
         }
 
-        libxml_clear_errors();
-
-        $xpath = new DOMXPath($dom);
-        $string = $xpath->evaluate("string($expression)");
-
-        if (false !== $string && is_string($string) && '' !== $string) {
-            return $string;
-        }
-
-        return null;
+        return HTMLDocument::createFromString($this->response, LIBXML_NOERROR)
+            ->querySelector($selector);
     }
 }

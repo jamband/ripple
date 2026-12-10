@@ -31,7 +31,9 @@ final class Bandcamp extends Provider implements ProviderInterface
     public function id(): string|null
     {
         $this->request($this->url);
-        $content = $this->query('//meta[@property="og:video"]/@content');
+
+        $content = $this->query('meta[property="og:video"]')
+            ?->getAttribute('content') ?: null;
 
         if (null !== $content) {
             preg_match('#(track|album)=(?<id>[0-9]+)#', $content, $matches);
@@ -44,13 +46,16 @@ final class Bandcamp extends Provider implements ProviderInterface
     {
         $this->request($this->url);
 
-        return $this->query('//meta[@property="og:title"]/@content');
+        return $this->query('meta[property="og:title"]')
+            ?->getAttribute('content') ?: null;
     }
 
     public function image(): string|null
     {
         $this->request($this->url);
-        $content = $this->query('//meta[@property="og:image"]/@content');
+
+        $content = $this->query('meta[property="og:image"]')
+            ?->getAttribute('content') ?: null;
 
         if (null !== $content) {
             return preg_replace('#\Ahttp:#', 'https:', $content);
