@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        php: ['8.3', '8.4', '8.5']
+        php: ['8.3', '8.4', '8.5', '8.6']
 
     steps:
       - name: Checkout
@@ -41,6 +41,7 @@ jobs:
         run: vendor/bin/phpunit
 
       - name: Run format
+        if: matrix.php != '8.6'
         run: vendor/bin/php-cs-fixer check
 
       - name: Run analyse
