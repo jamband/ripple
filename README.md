@@ -6,7 +6,7 @@ Get a track/album information from the URL.
 
 ## Requirements
 
-PHP 8.3 or later
+PHP 8.4 or later
 
 ## Installation
 
