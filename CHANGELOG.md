@@ -1,5 +1,9 @@
 # Ripple Change Log
 
+## v0.19.0 - 2026.12.10
+
+- Change: drop support for php 8.2 [80cf131](https://github.com/jamband/ripple/commit/80cf1314cec49aaec22938885f16da03242c7049)
+
 ## v0.18.1 - 2026.05.04
 
 - Fix: fix handle double-encoded soundcloud urls
